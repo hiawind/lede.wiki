@@ -5,3 +5,6 @@ make download V=s
 
 2. 分区size修改后
 在 > Kernel modules > Filesystems 选上 kmod-fs-f2fs 就可以了
+
+3. 修改kernel版本
+ target/linux/x86/Makefile
